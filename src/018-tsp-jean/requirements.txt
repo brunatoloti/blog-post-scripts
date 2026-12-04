@@ -1,0 +1,8 @@
+pyreadr
+pandas
+pulp[cbc]>=4
+matplotlib
+geopy
+networkx
+plotly
+nbformat>=4.2.0
